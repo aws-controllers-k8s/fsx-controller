@@ -87,6 +87,7 @@ rules:
   - backups
   - datarepositoryassociations
   - filesystems
+  - s3accesspointattachments
   - snapshots
   - storagevirtualmachines
   - volumes
@@ -104,6 +105,7 @@ rules:
   - backups/status
   - datarepositoryassociations/status
   - filesystems/status
+  - s3accesspointattachments/status
   - snapshots/status
   - storagevirtualmachines/status
   - volumes/status
